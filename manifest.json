@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "jonnyace.omatrace",
+  "name": "OmaTrace",
+  "version": "0.1.0",
+  "author": "Jonathan Wallace",
+  "license": "MIT",
+  "description": "Record before-and-after Omarchy state and export a privacy-checked support report.",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "OmaTrace",
+    "description": "Reproduce a desktop problem, see what changed, and copy a redacted Markdown report.",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
